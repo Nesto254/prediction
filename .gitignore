@@ -1,0 +1,5 @@
+node_modules/
+*.zip
+prediction-game/backend/predictions.json
+.DS_Store
+.env
