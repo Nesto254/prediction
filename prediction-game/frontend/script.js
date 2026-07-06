@@ -2,7 +2,7 @@ const matchesContainer = document.getElementById("matches");
 const leaderboardContainer = document.getElementById("leaderboard");
 const myPredictionsContainer = document.getElementById("my-predictions");
 
-const API_BASE = "http://localhost:5000";
+const API_BASE = "http://localhost:5000/api";
 
 // State
 let myPredictions = JSON.parse(localStorage.getItem("myPredictions") || "[]");
